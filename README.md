@@ -314,12 +314,13 @@ It offers a platform where individuals can exchange a wide range of items and se
 </table>
 <h2><i>💻 Stats</i></h2>
 <p class=MsoNormal align=center style='text-align:center'><o:p>&nbsp;</o:p></p>
-
+<p align="center">
+  <img src="https://github-readme-stats-sigma-vert-36.vercel.app/api?username=huzaifasarmad1&show_icons=true&theme=gotham&count_private=true" />
+  <img src="https://github-readme-stats-sigma-vert-36.vercel.app/api/top-langs?username=huzaifasarmad1&layout=compact&theme=gotham" />
+</p>
 </div>
 
 </body>
 
-![Huzaifa's GitHub stats](https://github-readme-stats-sigma-vert-36.vercel.app/api?username=huzaifasarmad1&show_icons=true&theme=gotham&count_private=true&include_all_commits=true&cache_seconds=1800)
 
-![Top Langs](https://github-readme-stats-sigma-vert-36.vercel.app/api/top-langs?username=huzaifasarmad1&layout=compact&theme=gotham&langs_count=8&cache_seconds=1800)
 
