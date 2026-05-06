@@ -320,4 +320,5 @@ It offers a platform where individuals can exchange a wide range of items and se
 </body>
 
 [![Huzaifa's github stats](https://github-readme-stats.vercel.app/api?username=huzaifasarmad1&theme=gotham&show_icons=true&count_private=true)](https://github.com/huzaifasarmad1)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifasarmad1&theme=gotham&show_icons=true&layout=compact)](https://github.com/huzaifasarmad1)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=huzaifasarmad1&theme=gotham&layout=compact)](https://github.com/huzaifasarmad1)
+
