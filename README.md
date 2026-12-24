@@ -26,7 +26,7 @@ Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 | **[ScoutAU](https://scoutau.com.au/)**<br>Australia | Basketball scouting database with player stats, verified scouting reports and comparisons for agents, coaches and general managers | TypeScript, React, Node.js, Express.js, MongoDB |
 | **[Cash Canvas](https://www.mycashcanvas.com/)**<br>France | Personal finance platform with shared household canvases, multi-currency support and CashBot, an OpenAI-based assistant | TypeScript, React, Node.js, Express.js, MongoDB, OpenAI API |
 | **[SwapCo](https://swapco.com.au/)**<br>Australia | Mobile app for swapping goods and services. I worked on the frontend, backend and UI/UX | React, Node.js, Express.js, MongoDB |
-| **[Remmi](https://remmi.com.au/)**<br>Australia | Real estate platform (formerly AgentMarket) connecting buyers, sellers and renters with agents. I built REST APIs and managed AWS deployments | React, Node.js, Express.js, MongoDB |
+| **[Remmi](https://remmi.com.au/)**<br>Australia | Real estate platform connecting buyers, sellers and renters with agents. I built REST APIs and managed AWS deployments | React, Node.js, Express.js, MongoDB |
 | **[Falaya](https://falaya.com/)**<br>United States | Flat-fee real estate platform where sellers list homes and manage leads, offers and documents | React, Node.js, Express.js, MongoDB |
 
 ## Tech stack
