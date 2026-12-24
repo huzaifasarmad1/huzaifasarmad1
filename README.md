@@ -4,11 +4,11 @@
 
 I build web and mobile applications, AI agents and workflow automations. 5+ years of experience with Node.js, NestJS, React and Angular, delivering real estate, finance, marketplace and sports analytics products for clients in Australia, France and the United States.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge)](https://huzaifasarmad1.github.io/)
-[![Resume](https://img.shields.io/badge/Resume-334155?style=for-the-badge&logo=readdotcv&logoColor=white)](https://huzaifasarmad1.github.io/HuzaifaSarmad_resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/huzaifasarmad/)
-[![Upwork](https://img.shields.io/badge/Upwork-3C8224?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/huzaifas47)
-[![Email](https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huzaifa8300@gmail.com)
+<a href="https://huzaifasarmad1.github.io/"><img src="images/buttons/portfolio.svg" alt="Portfolio" height="36"></a>
+<a href="https://huzaifasarmad1.github.io/HuzaifaSarmad_resume.pdf"><img src="images/buttons/resume.svg" alt="Resume" height="36"></a>
+<a href="https://www.linkedin.com/in/huzaifasarmad/"><img src="images/buttons/linkedin.svg" alt="LinkedIn" height="36"></a>
+<a href="https://upwork.com/freelancers/huzaifas47"><img src="images/buttons/upwork.svg" alt="Upwork" height="36"></a>
+<a href="mailto:huzaifa8300@gmail.com"><img src="images/buttons/email.svg" alt="Email" height="36"></a>
 
 ## What I do
 
