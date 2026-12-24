@@ -33,51 +33,51 @@ Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 
 **AI and automation**
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-1F2937?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/claude-dark.svg"><img src="images/stack/claude-light.svg" alt="Claude" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/openai-dark.svg"><img src="images/stack/openai-light.svg" alt="OpenAI" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/mcp-dark.svg"><img src="images/stack/mcp-light.svg" alt="MCP" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/rag-dark.svg"><img src="images/stack/rag-light.svg" alt="RAG" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/n8n-dark.svg"><img src="images/stack/n8n-light.svg" alt="n8n" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/make-dark.svg"><img src="images/stack/make-light.svg" alt="Make" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/zapier-dark.svg"><img src="images/stack/zapier-light.svg" alt="Zapier" height="32"></picture>
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/typescript-dark.svg"><img src="images/stack/typescript-light.svg" alt="TypeScript" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/javascript-dark.svg"><img src="images/stack/javascript-light.svg" alt="JavaScript" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/python-dark.svg"><img src="images/stack/python-light.svg" alt="Python" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/go-dark.svg"><img src="images/stack/go-light.svg" alt="Go" height="32"></picture>
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-1F2937?style=flat-square&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/nodejs-dark.svg"><img src="images/stack/nodejs-light.svg" alt="Node.js" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/nestjs-dark.svg"><img src="images/stack/nestjs-light.svg" alt="NestJS" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/express-dark.svg"><img src="images/stack/express-light.svg" alt="Express.js" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/graphql-dark.svg"><img src="images/stack/graphql-light.svg" alt="GraphQL" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/kafka-dark.svg"><img src="images/stack/kafka-light.svg" alt="Apache Kafka" height="32"></picture>
 
 **Frontend and mobile**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-C3002F?style=flat-square&logo=angular&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/react-dark.svg"><img src="images/stack/react-light.svg" alt="React" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/nextjs-dark.svg"><img src="images/stack/nextjs-light.svg" alt="Next.js" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/angular-dark.svg"><img src="images/stack/angular-light.svg" alt="Angular" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/react-native-dark.svg"><img src="images/stack/react-native-light.svg" alt="React Native" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/ionic-dark.svg"><img src="images/stack/ionic-light.svg" alt="Ionic" height="32"></picture>
 
 **Data**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-3F8F3B?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-D82C20?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/postgresql-dark.svg"><img src="images/stack/postgresql-light.svg" alt="PostgreSQL" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/mongodb-dark.svg"><img src="images/stack/mongodb-light.svg" alt="MongoDB" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/redis-dark.svg"><img src="images/stack/redis-light.svg" alt="Redis" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/firebase-dark.svg"><img src="images/stack/firebase-light.svg" alt="Firebase" height="32"></picture>
 
 **Cloud and DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-B83A2B?style=flat-square&logo=jenkins&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/aws-dark.svg"><img src="images/stack/aws-light.svg" alt="AWS" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/google-cloud-dark.svg"><img src="images/stack/google-cloud-light.svg" alt="Google Cloud" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/docker-dark.svg"><img src="images/stack/docker-light.svg" alt="Docker" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/kubernetes-dark.svg"><img src="images/stack/kubernetes-light.svg" alt="Kubernetes" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/jenkins-dark.svg"><img src="images/stack/jenkins-light.svg" alt="Jenkins" height="32"></picture>
 
 ## Let's work together
 
