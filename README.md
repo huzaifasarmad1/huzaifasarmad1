@@ -1,326 +1,84 @@
-# Hi there, I'm Huzaifa Sarmad
+# Huzaifa Sarmad
 
-### I'm a Software Developer | Founder | Full Stack Developer
-- 🔭 I’m currently working as a Senior Software Engineer
-- 🌱 I’m currently learning Go, Ruby, Scala, and Kotlin.
+### Software & AI Engineer
 
-<h2><i>💻 Technologies/Tools I am Familiar with</i></h2>
-<h3> Frontend </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/angular.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/react.png"width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/javascript.png" width="250">
-    </td>
-     <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/html.png" width="250">
-    </td>
-</tr>
-  <tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/css.svg" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/tailwind.svg"width="250" >
-    </td>
-        <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/mui.png "width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/ngzorro.svg" width="250">
-    </td>
-</tr>
-</table>
-</br>
+I build web and mobile applications, AI agents and workflow automations. 5+ years of experience with Node.js, NestJS, React and Angular, delivering real estate, finance, marketplace and sports analytics products for clients in Australia, France and the United States.
 
-<h3> Backend </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/nodejs.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/python.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/golang.png" width="250">
-    </td>
-     <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/php.svg" width="250">
-    </td>
-</tr>
-</table>
-</br>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge)](https://huzaifasarmad1.github.io/)
+[![Resume](https://img.shields.io/badge/Resume-334155?style=for-the-badge&logo=readdotcv&logoColor=white)](https://huzaifasarmad1.github.io/HuzaifaSarmad_resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/huzaifasarmad/)
+[![Upwork](https://img.shields.io/badge/Upwork-3C8224?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/huzaifas47)
+[![Email](https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huzaifa8300@gmail.com)
 
-<h3> Mobile </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/ionic.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/react-native.png" width="250" >
-    </td>
-</tr>
-</table>
-</br>
+## What I do
 
-<h3> Database </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/postgresql.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/mongodb.png" width="250" >
-    </td>
-      <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/mysql.png" width="250" >
-    </td>
-        <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/firebase.png" width="250" >
-    </td>
-</tr>
-  <tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/redis.png" width="250" >
-    </td>
-</tr>
-</table>
+- **Web apps and APIs:** production applications and REST APIs with NestJS, Express.js, React and Angular
+- **AI agents:** document extraction, lead qualification and customer support, grounded in client data with Claude, OpenAI and RAG
+- **Workflow automation:** CRM, marketing and operations workflows with n8n, Make, Zapier and GoHighLevel
+- **Architecture:** multi-tenant systems with isolated client data, deployed on AWS and GCP
 
-</br>
+Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 
-<h3> Frameworks </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/expressjs.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/nestjs.png" width="250" >
-    </td>
-      <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/flask.png" width="250" >
-    </td>
-        <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/nextjs.svg" width="250" >
-    </td>
-</tr>
-  <tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/codeigniter.svg" width="250" >
-    </td>
-</tr>
-</table>
+## Featured projects
 
-</br>
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **[ScoutAU](https://scoutau.com.au/)**<br>Australia | Basketball scouting database with player stats, verified scouting reports and comparisons for agents, coaches and general managers | TypeScript, React, Node.js, Express.js, MongoDB |
+| **[Cash Canvas](https://www.mycashcanvas.com/)**<br>France | Personal finance platform with shared household canvases, multi-currency support and CashBot, an OpenAI-based assistant | TypeScript, React, Node.js, Express.js, MongoDB, OpenAI API |
+| **[SwapCo](https://swapco.com.au/)**<br>Australia | Mobile app for swapping goods and services. I worked on the frontend, backend and UI/UX | React, Node.js, Express.js, MongoDB |
+| **[Remmi](https://remmi.com.au/)**<br>Australia | Real estate platform (formerly AgentMarket) connecting buyers, sellers and renters with agents. I built REST APIs and managed AWS deployments | React, Node.js, Express.js, MongoDB |
+| **[Falaya](https://falaya.com/)**<br>United States | Flat-fee real estate platform where sellers list homes and manage leads, offers and documents | React, Node.js, Express.js, MongoDB |
 
-<h3> Cloud </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/aws.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/gcp.png" width="250" >
-    </td>
-</tr>
-</table>
+## Tech stack
 
-</br>
+**AI and automation**
 
-<h3> DevOps </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/jenkins.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/docker.png" width="250" >
-    </td>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/kubernetes.png" width="250" >
-    </td>
-</tr>
-</table>
-</br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-1F2937?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
 
-<h3> CMS </h3>
-<table width="100">
-<tr>
-    <td align='center' width="250">
-        <img src="https://github.com/huzaifasarmad1/huzaifasarmad1/blob/main/images/wordpress.png" width="250" >
-    </td>
-</tr>
-</table>
-</br>
+**Languages**
 
-<h2><i>💻 Projects I Worked On</i></h2>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
 
-<body lang=EN-US style='tab-interval:.5in'>
+**Backend**
 
-<div class=WordSection1>
+![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-1F2937?style=flat-square&logo=express&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
-<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
- style='border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
- mso-yfti-tbllook:1184;mso-padding-alt:0in 5.4pt 0in 5.4pt'>
- <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
-  <td width=96 valign=top style='width:71.75pt;border:solid windowtext 1.0pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><b style='mso-bidi-font-weight:normal'><span
-  style='font-family:Dosis;mso-bidi-font-family:"Times New Roman"'>Project Name<o:p></o:p></span></b></p>
-  </td>
-  <td width=196 valign=top style='width:147.35pt;border:solid windowtext 1.0pt;
-  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
-  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><b style='mso-bidi-font-weight:normal'><span
-  style='font-family:Dosis;mso-bidi-font-family:"Times New Roman"'>Description<o:p></o:p></span></b></p>
-  </td>
-  <td width=170 valign=top style='width:127.15pt;border:solid windowtext 1.0pt;
-  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
-  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><b style='mso-bidi-font-weight:normal'><span
-  style='font-family:Dosis;mso-bidi-font-family:"Times New Roman"'>Responsibilities<o:p></o:p></span></b></p>
-  </td>
-  <td width=162 valign=top style='width:121.25pt;border:solid windowtext 1.0pt;
-  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
-  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><b style='mso-bidi-font-weight:normal'><span
-  style='font-family:Dosis;mso-bidi-font-family:"Times New Roman"'>URL<o:p></o:p></span></b></p>
-  </td>
- </tr>
-     <tr style='mso-yfti-irow:1'>
-  <td width=96 valign=top style='width:71.75pt;border:solid windowtext 1.0pt;
-  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span class=SpellE><span
-  style='font-family:Dosis'>Dialeats</span></span><span style='font-family:Dosis'><o:p></o:p></span></p>
-  </td>
-  <td width=196 valign=top style='width:147.35pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>Dial Eats is a food delivery service in Zimbabwe. Customers can order meals from local restaurants and get them delivered right to their door.<o:p></o:p></span></p>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>The platform helps people easily enjoy their favorite foods at home, offering a variety of dining options. <o:p></o:p></span></p>
-  </td>
-  <td width=170 valign=top style='width:127.15pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Leading the Web/Mobile Team.<o:p></o:p></span></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Writing Frontend and backend code <o:p></o:p></span></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Managing the deployments on <span
-  class=SpellE>aws</span>.<o:p></o:p></span></p>
-  </td>
-  <td width=162 valign=top style='width:121.25pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>https://dialeats.co.zw<o:p></o:p></span></p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:1'>
-  <td width=96 valign=top style='width:71.75pt;border:solid windowtext 1.0pt;
-  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span class=SpellE><span
-  style='font-family:Dosis'>Agent Market</span></span><span style='font-family:Dosis'><o:p></o:p></span></p>
-  </td>
-  <td width=196 valign=top style='width:147.35pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>AgentMarket is an online real estate site in Australia. It lets people find homes, compare listings, and connect with local agents for buying, selling, or renting.<o:p></o:p></span></p>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>The platform aims to make property transactions easier by bringing buyers, sellers, and agents together in one place.<o:p></o:p></span></p>
-  </td>
-  <td width=170 valign=top style='width:127.15pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Working in backend team to write server code<o:p></o:p></span></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Implementing RESTful APIs for frontend integration <o:p></o:p></span></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Managing the deployments on <span
-  class=SpellE>aws</span>.<o:p></o:p></span></p>
-  </td>
-  <td width=162 valign=top style='width:121.25pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>https://agentmarket.com.au<o:p></o:p></span></p>
-  </td>
- </tr>
- <tr style='mso-yfti-irow:2'>
-  <td width=96 valign=top style='width:71.75pt;border:solid windowtext 1.0pt;
-  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
-  padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span class=SpellE><span
-  style='font-family:Dosis'>SwapCo</span></span><span style='font-family:
-  Dosis'><o:p></o:p></span></p>
-  </td>
-  <td width=196 valign=top style='width:147.35pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>SwapCo is a pioneering mobile application, designed to facilitate the swapping of goods and services among users.<o:p></o:p></span></p>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span class=GramE><span
-  style='font-family:Dosis'></span></span><span style='font-family:Dosis'>
-It offers a platform where individuals can exchange a wide range of items and services, from gardening tools to beauty treatments.<o:p></o:p></span></p>
-  </td>
-  <td width=170 valign=top style='width:127.15pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Writing Frontend and backend code<o:p></o:p></span></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Collaborating on UI/UX design to ensure responsive and user-friendly interfaces<o:p></o:p></span></p>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span style='font-family:Dosis'>Integrating backend services with frontend<o:p></o:p></span></p>
-  </td>
-  <td width=162 valign=top style='width:121.25pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
-  mso-border-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0in;margin-bottom:.0001pt;
-  text-align:center;line-height:normal'><span style='font-family:Dosis'>https://swapco.com.au<o:p></o:p></span></p>
-  </td>
- </tr>
-</table>
-<h2><i>💻 Stats</i></h2>
-<p class=MsoNormal align=center style='text-align:center'><o:p>&nbsp;</o:p></p>
-<p align="center">
-  <img src="https://github-readme-stats-sigma-vert-36.vercel.app/api?username=huzaifasarmad1&show_icons=true&theme=gotham&count_private=true" />
-  <img src="https://github-readme-stats-sigma-vert-36.vercel.app/api/top-langs?username=huzaifasarmad1&layout=compact&theme=gotham" />
-</p>
-</div>
+**Frontend and mobile**
 
-</body>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-C3002F?style=flat-square&logo=angular&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
 
+**Data**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-3F8F3B?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-D82C20?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
+**Cloud and DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-B83A2B?style=flat-square&logo=jenkins&logoColor=white)
+
+## Let's work together
+
+I'm open to work on web applications, AI agents and automation projects. [Email me](mailto:huzaifa8300@gmail.com) or use the [contact form on my portfolio](https://huzaifasarmad1.github.io/#contact).
