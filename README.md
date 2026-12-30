@@ -1,8 +1,8 @@
 # Huzaifa Sarmad
 
-### Software & AI Engineer
+### Software Engineer
 
-I build web and mobile applications, AI agents and workflow automations. 5+ years of experience with Node.js, NestJS, React and Angular, delivering real estate, finance, marketplace and sports analytics products for clients in Australia, France and the United States.
+I build production web applications and REST APIs with NestJS, Node.js, Express.js, React and Angular. 4+ years of experience delivering real estate, finance, marketplace and sports analytics products for clients in Australia, France and the United States.
 
 <a href="https://huzaifasarmad1.github.io/"><img src="images/buttons/portfolio.svg" alt="Portfolio" height="36"></a>
 <a href="https://huzaifasarmad1.github.io/HuzaifaSarmad_resume.pdf"><img src="images/buttons/resume.svg" alt="Resume" height="36"></a>
@@ -13,9 +13,10 @@ I build web and mobile applications, AI agents and workflow automations. 5+ year
 ## What I do
 
 - **Web apps and APIs:** production applications and REST APIs with NestJS, Express.js, React and Angular
-- **AI agents:** document extraction, lead qualification and customer support, grounded in client data with Claude, OpenAI and RAG
-- **Workflow automation:** CRM, marketing and operations workflows with n8n, Make, Zapier and GoHighLevel
-- **Architecture:** multi-tenant systems with isolated client data, deployed on AWS and GCP
+- **Multi-tenant systems:** PostgreSQL schemas that keep each client organization's data isolated and secure
+- **Event-driven processing:** background jobs and events with Kafka and BullMQ
+- **Quality:** Domain-Driven Design, TDD and proven design patterns, with every change tested and reviewed before merge
+- **Delivery:** deployment and performance work on AWS and GCP, using AI coding agents in a spec-driven, test-gated workflow
 
 Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 
@@ -31,22 +32,13 @@ Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 
 ## Tech stack
 
-**AI and automation**
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/claude-dark.svg"><img src="images/stack/claude-light.svg" alt="Claude" height="32"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/openai-dark.svg"><img src="images/stack/openai-light.svg" alt="OpenAI" height="32"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/mcp-dark.svg"><img src="images/stack/mcp-light.svg" alt="MCP" height="32"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/rag-dark.svg"><img src="images/stack/rag-light.svg" alt="RAG" height="32"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/n8n-dark.svg"><img src="images/stack/n8n-light.svg" alt="n8n" height="32"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/make-dark.svg"><img src="images/stack/make-light.svg" alt="Make" height="32"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/zapier-dark.svg"><img src="images/stack/zapier-light.svg" alt="Zapier" height="32"></picture>
-
 **Languages**
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/typescript-dark.svg"><img src="images/stack/typescript-light.svg" alt="TypeScript" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/javascript-dark.svg"><img src="images/stack/javascript-light.svg" alt="JavaScript" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/python-dark.svg"><img src="images/stack/python-light.svg" alt="Python" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/go-dark.svg"><img src="images/stack/go-light.svg" alt="Go" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/sql-dark.svg"><img src="images/stack/sql-light.svg" alt="SQL" height="32"></picture>
 
 **Backend**
 
@@ -54,7 +46,11 @@ Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/nestjs-dark.svg"><img src="images/stack/nestjs-light.svg" alt="NestJS" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/express-dark.svg"><img src="images/stack/express-light.svg" alt="Express.js" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/graphql-dark.svg"><img src="images/stack/graphql-light.svg" alt="GraphQL" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/rest-dark.svg"><img src="images/stack/rest-light.svg" alt="REST" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/websockets-dark.svg"><img src="images/stack/websockets-light.svg" alt="WebSockets" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/sse-dark.svg"><img src="images/stack/sse-light.svg" alt="SSE" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/kafka-dark.svg"><img src="images/stack/kafka-light.svg" alt="Apache Kafka" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/bullmq-dark.svg"><img src="images/stack/bullmq-light.svg" alt="BullMQ" height="32"></picture>
 
 **Frontend and mobile**
 
@@ -70,6 +66,7 @@ Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/mongodb-dark.svg"><img src="images/stack/mongodb-light.svg" alt="MongoDB" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/redis-dark.svg"><img src="images/stack/redis-light.svg" alt="Redis" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/firebase-dark.svg"><img src="images/stack/firebase-light.svg" alt="Firebase" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/clickhouse-dark.svg"><img src="images/stack/clickhouse-light.svg" alt="ClickHouse" height="32"></picture>
 
 **Cloud and DevOps**
 
@@ -77,8 +74,23 @@ Currently a Software Engineer at **Codeswave** in Islamabad, Pakistan.
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/google-cloud-dark.svg"><img src="images/stack/google-cloud-light.svg" alt="Google Cloud" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/docker-dark.svg"><img src="images/stack/docker-light.svg" alt="Docker" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/kubernetes-dark.svg"><img src="images/stack/kubernetes-light.svg" alt="Kubernetes" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/nginx-dark.svg"><img src="images/stack/nginx-light.svg" alt="Nginx" height="32"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/jenkins-dark.svg"><img src="images/stack/jenkins-light.svg" alt="Jenkins" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/ci-cd-dark.svg"><img src="images/stack/ci-cd-light.svg" alt="CI/CD" height="32"></picture>
+
+**AI and LLMs**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/openai-dark.svg"><img src="images/stack/openai-light.svg" alt="OpenAI API" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/claude-dark.svg"><img src="images/stack/claude-light.svg" alt="Claude" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/cursor-dark.svg"><img src="images/stack/cursor-light.svg" alt="Cursor" height="32"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/mcp-dark.svg"><img src="images/stack/mcp-light.svg" alt="MCP" height="32"></picture>
+
+**Architecture:** system design, distributed systems, event-driven architecture, multi-tenant architecture, background job processing, real-time features
+
+**Practices:** Domain-Driven Design, TDD, Extreme Programming, railway-oriented programming
+
+**Design patterns:** Specification, Strategy, Observer, Factory, Repository, Outbox
 
 ## Let's work together
 
-I'm open to work on web applications, AI agents and automation projects. [Email me](mailto:huzaifa8300@gmail.com) or use the [contact form on my portfolio](https://huzaifasarmad1.github.io/#contact).
+I'm open to work on web applications, REST APIs and mobile apps. [Email me](mailto:huzaifa8300@gmail.com) or use the [contact form on my portfolio](https://huzaifasarmad1.github.io/#contact).
